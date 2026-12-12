@@ -75,6 +75,17 @@ export default function Footer() {
               </li>
               <li>
                 <a
+                  href="https://app.marckon.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 font-medium text-[#4F46E5] hover:underline"
+                >
+                  Campaign Portal
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </li>
+              <li>
+                <a
                   href={CONTACT_INFO.visualizerUrl}
                   target="_blank"
                   rel="noreferrer"

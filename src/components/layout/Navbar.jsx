@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
-import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X, ArrowUpRight, Lock } from "lucide-react";
 
 const navItems = [
   { label: "Home", to: "/" },
@@ -58,8 +58,17 @@ export default function Navbar() {
           ))}
         </nav>
 
-        {/* Right: Dual CTAs */}
+        {/* Right: Portal Login + Dual CTAs */}
         <div className="hidden items-center gap-3 md:flex">
+          <a
+            href="https://app.marckon.com"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 transition hover:bg-slate-100 hover:text-[#4F46E5]"
+          >
+            <Lock className="h-3.5 w-3.5" />
+            Campaign Portal
+          </a>
           <a
             href="/#become-a-host"
             onClick={handleHostScroll}
@@ -109,7 +118,22 @@ export default function Navbar() {
                 {item.label}
               </NavLink>
             ))}
-            <div className="grid grid-cols-2 gap-3 pt-3">
+
+            <a
+              href="https://app.marckon.com"
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => setMobileOpen(false)}
+              className="inline-flex items-center justify-between rounded-lg border border-indigo-100 bg-[#EEF2FF]/60 px-3 py-2.5 text-sm font-semibold text-[#4F46E5]"
+            >
+              <span className="inline-flex items-center gap-2">
+                <Lock className="h-4 w-4" />
+                Advertiser Campaign Portal
+              </span>
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
+
+            <div className="grid grid-cols-2 gap-3 pt-2">
               <a
                 href="/#become-a-host"
                 onClick={handleHostScroll}
