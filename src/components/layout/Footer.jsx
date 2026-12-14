@@ -115,7 +115,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href={CONTACT_INFO.whatsappUrl}
+                  href={`tel:${CONTACT_INFO.phone.replace(/\s+/g, "")}`}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 hover:text-[#4F46E5]"
