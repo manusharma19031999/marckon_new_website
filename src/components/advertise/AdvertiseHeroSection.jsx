@@ -32,13 +32,13 @@ export default function AdvertiseHeroSection() {
           </div>
 
           <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0F172A] sm:text-5xl">
-            Advertise Where Your Customers Actually Dwell—Not Scroll Past.
+            Advertise Where Your Customers Actually Dwell - Not Scroll Past.
           </h1>
 
           <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
             Launch high-recall vertical video and display campaigns across
             curated gyms, specialty cafés, healthcare clinics, and corporate
-            lobbies in Jaipur—backed by timestamped Proof-of-Play logs and
+            lobbies in Jaipur-backed by timestamped Proof-of-Play logs and
             instant remote creative updates.
           </p>
 

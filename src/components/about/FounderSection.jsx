@@ -16,7 +16,7 @@ export default function FounderSection() {
                 {hasPortrait ? (
                   <img
                     src={portraitUrl}
-                    alt="Manu Sharma — Founder of MARCKON"
+                    alt="Manu Sharma - Founder of MARCKON"
                     className="h-full w-full object-cover"
                   />
                 ) : (
@@ -97,7 +97,7 @@ export default function FounderSection() {
                 <p>
                   Recognizing the limitations of traditional outdoor
                   advertising, I founded MARCKON to combine commercial display
-                  hardware, cloud telemetry, and 3D/AR technologies—making
+                  hardware, cloud telemetry, and 3D/AR technologies - making
                   physical advertising smarter, more connected, and measurable.
                 </p>
                 <p>
@@ -116,7 +116,7 @@ export default function FounderSection() {
                 style={{ fontFamily: "'Caveat', cursive" }}
                 className="mt-5 text-2xl font-bold text-[#4F46E5] sm:text-3xl"
               >
-                — Founder, MARCKON
+                - Founder, MARCKON
               </p>
             </div>
           </div>

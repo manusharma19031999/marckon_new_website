@@ -3,7 +3,7 @@ const principles = [
     index: "01",
     title: "Sustainability by Design 🌱",
     description:
-      "Every cloud-updated digital loop replaces hundreds of single-use PVC vinyl banners and printed flyers—keeping offline brand growth clean and waste-free.",
+      "Every cloud-updated digital loop replaces hundreds of single-use PVC vinyl banners and printed flyers - keeping offline brand growth clean and waste-free.",
   },
   {
     index: "02",

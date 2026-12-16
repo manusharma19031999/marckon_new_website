@@ -25,8 +25,8 @@ export default function VisionMissionSection() {
                 <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
                   We envision a future where every high-dwell indoor commercial
                   space seamlessly connects businesses with attentive local
-                  audiences—effortlessly, sustainably, and with complete digital
-                  transparency.
+                  audiences - effortlessly, sustainably, and with complete
+                  digital transparency.
                 </p>
               </div>
             </div>

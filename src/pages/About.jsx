@@ -14,7 +14,7 @@ export default function About() {
       </title>
       <meta
         name="description"
-        content="Discover why we started MARCKON in Jaipur—eliminating single-use plastic flex waste, making offline ads affordable, monetizing idle indoor spaces, and previewing ads in 3D/AR."
+        content="Discover why we started MARCKON in Jaipur-eliminating single-use plastic flex waste, making offline ads affordable, monetizing idle indoor spaces, and previewing ads in 3D/AR."
       />
 
       <main className="bg-[#F8FAFC] text-[#0F172A]">

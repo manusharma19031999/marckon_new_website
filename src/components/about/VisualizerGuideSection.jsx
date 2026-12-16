@@ -12,7 +12,7 @@ const whyVisualizePoints = [
   "Check real-world font readability & colors before launching a campaign",
   "Verify how your 9:16 vertical creative frames on an actual standee screen",
   "Preview the standee's exact physical footprint inside your lobby or venue",
-  "Zero guesswork—test designs freely in seconds right from your browser",
+  "Zero guesswork - test designs freely in seconds right from your browser",
 ];
 
 const howItWorksSteps = [
@@ -20,7 +20,7 @@ const howItWorksSteps = [
     step: "STEP 01",
     title: "Open the Interactive 3D Standee",
     description:
-      "Launch our web visualizer to inspect a true-to-proportion 3D MARCKON digital standee—rotate, zoom, and view the slim commercial frame from any angle.",
+      "Launch our web visualizer to inspect a true-to-proportion 3D MARCKON digital standee - rotate, zoom, and view the slim commercial frame from any angle.",
     icon: Box,
   },
   {
@@ -34,7 +34,7 @@ const howItWorksSteps = [
     step: "STEP 03",
     title: 'Tap "View in Your Room" (AR)',
     description:
-      'Press "View in your room" on your phone to activate your camera and place the life-size standee right onto your floor—seeing how your ad looks in real life.',
+      'Press "View in your room" on your phone to activate your camera and place the life-size standee right onto your floor - seeing how your ad looks in real life.',
     icon: Smartphone,
   },
 ];
@@ -59,8 +59,8 @@ export default function VisualizerGuideSection() {
               <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
                 Never wonder how your creative will look on a physical screen.
                 Our built-in 3D & AR Visualizer lets advertisers and venue hosts
-                preview live creatives on a virtual standee—and place it inside
-                any real room using a smartphone camera.
+                preview live creatives on a virtual standee - and place it
+                inside any real room using a smartphone camera.
               </p>
 
               {/* Concise "Why Visualize" Bullets */}

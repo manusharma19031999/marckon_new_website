@@ -5,11 +5,11 @@ const chapters = [
     number: "01",
     emoji: "💸",
     sketchTag: "Chapter 01 · The Online Ad Trap",
-    title: "Everyone Chased Clicks—While Brands Burned Budget & Time",
+    title: "Everyone Chased Clicks - While Brands Burned Budget & Time",
     story:
-      "When the entire market rushed toward online ads, customer acquisition costs skyrocketed. We watched brands pour endless money, time, and creative effort into crowded digital feeds—only to be scrolled past in milliseconds without ever reaching their real local buyers.",
+      "When the entire market rushed toward online ads, customer acquisition costs skyrocketed. We watched brands pour endless money, time, and creative effort into crowded digital feeds - only to be scrolled past in milliseconds without ever reaching their real local buyers.",
     sketchQuote:
-      "“High ad spend, exhausting algorithms—and zero guaranteed local attention.”",
+      "“High ad spend, exhausting algorithms - and zero guaranteed local attention.”",
     imageKey: "aboutStoryCh1",
     bgTint: "from-indigo-50/70 via-white to-slate-50/80",
   },
@@ -31,9 +31,9 @@ const chapters = [
     sketchTag: "Chapter 03 · The MARCKON Spark",
     title: "Smart, Zero-Waste Screens That Reach Your Actual Audience",
     story:
-      "That gap sparked MARCKON. Instead of wasteful static posters or noisy online feeds, we place cloud-connected vertical digital standees inside high-dwell venues—allowing businesses of every category and budget to reach real audiences with instant updates and zero plastic waste.",
+      "That gap sparked MARCKON. Instead of wasteful static posters or noisy online feeds, we place cloud-connected vertical digital standees inside high-dwell venues - allowing businesses of every category and budget to reach real audiences with instant updates and zero plastic waste.",
     sketchQuote:
-      "“Affordable for local startups & enterprises alike—100% paper & plastic free.”",
+      "“Affordable for local startups & enterprises alike - 100% paper & plastic free.”",
     imageKey: "aboutStoryCh3",
     bgTint: "from-indigo-50/80 via-white to-indigo-50/30",
   },
@@ -43,9 +43,9 @@ const chapters = [
     sketchTag: "Chapter 04 · Unlocking Idle Real Estate",
     title: "Turning Vacant Indoor Corners Into Passive Monthly Income",
     story:
-      "At the same time, we noticed gyms, cafés, clinics, and commercial lobbies had prime 2×2 sq. ft. corners sitting completely unused. By partnering with venue hosts to monetize that idle indoor real estate with guaranteed monthly rent—and a 100% competitor-free guarantee—everyone wins.",
+      "At the same time, we noticed gyms, cafés, clinics, and commercial lobbies had prime 2×2 sq. ft. corners sitting completely unused. By partnering with venue hosts to monetize that idle indoor real estate with guaranteed monthly rentand a 100% competitor-free guarantee - everyone wins.",
     sketchQuote:
-      "“Idle floor space becomes passive rent—with zero competing brands ever.”",
+      "“Idle floor space becomes passive rent - with zero competing brands ever.”",
     imageKey: "aboutStoryCh4",
     bgTint: "from-slate-100/70 via-white to-indigo-50/50",
   },

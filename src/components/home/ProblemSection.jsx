@@ -46,7 +46,7 @@ const comparisons = [
     points: [
       "Up to 85% lower entry cost than traditional static billboards",
       "Captive 30–60 min dwell times inside gyms, clinics, and cafés",
-      "Strict category exclusivity — zero competitors on your host screen",
+      "Strict category exclusivity - zero competitors on your host screen",
       "Cryptographic Proof-of-Play logs & live mobile ad verification",
     ],
   },

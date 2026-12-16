@@ -34,7 +34,7 @@ const launchSteps = [
     step: "03",
     title: "Instant Cloud Sync",
     description:
-      "Your ad deploys over-the-air across active screens—no printing delays or physical visits.",
+      "Your ad deploys over-the-air across active screens - no printing delays or physical visits.",
   },
   {
     step: "04",
@@ -435,7 +435,7 @@ export default function CampaignBriefFormSection({
               <span className="block sm:mt-1">in 4 Simple Steps</span>
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-              Zero printing vendors, zero manual USB updates—see how quickly
+              Zero printing vendors, zero manual USB updates - see how quickly
               your brand goes live across curated MARCKON screens.
             </p>
           </div>

@@ -67,7 +67,7 @@ const businessStages = [
     tag: "HYPER-LOCAL PRECISION",
     title: "Local SMBs & Clinics",
     subtitle:
-      "Own your immediate neighborhood with indoor digital standee ads—without ₹1L+ billboard minimums or agency lock-ins.",
+      "Own your immediate neighborhood with indoor digital standee ads - without ₹1L+ billboard minimums or agency lock-ins.",
     icon: Store,
     ctaLabel: "Explore Hyper-Local DOOH",
     ctaLink: "/advertise?tier=starter",
@@ -158,7 +158,7 @@ export default function AudienceSolutionsSection() {
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
             Whether you are a neighborhood clinic, a fast-scaling D2C startup,
-            or an established enterprise—MARCKON tailors contextual physical
+            or an established enterprise-MARCKON tailors contextual physical
             screen reach to your growth stage and media budget.
           </p>
         </div>

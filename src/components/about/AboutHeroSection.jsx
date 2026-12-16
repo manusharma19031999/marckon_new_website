@@ -21,7 +21,7 @@ export default function AboutHeroSection() {
             </div>
 
             <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-[#0F172A] sm:text-5xl lg:leading-[1.14]">
-              Reimagining Offline Brand Presence—{" "}
+              Reimagining Offline Brand Presence -{" "}
               <span className="text-[#4F46E5]">Smarter,</span>{" "}
               <span className="text-emerald-700">Greener,</span>{" "}
               <span className="text-[#4F46E5]">
@@ -31,7 +31,7 @@ export default function AboutHeroSection() {
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
               Founded in Jaipur in 2026, MARCKON bridges real-world dwell time
-              with cloud-connected digital screens—helping businesses of every
+              with cloud-connected digital screens - helping businesses of every
               size connect with genuine local audiences without single-use
               plastic waste or inflated ad spend.
             </p>

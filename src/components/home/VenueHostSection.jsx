@@ -27,7 +27,7 @@ const hostGuarantees = [
   {
     title: "100% Competitor-Free Screen Guarantee",
     description:
-      "Guarantee a competitor-free advertising space in your venue, with no rival brands or competing businesses displayed on your digital screen — EVER.",
+      "Guarantee a competitor-free advertising space in your venue, with no rival brands or competing businesses displayed on your digital screen - EVER.",
     icon: ShieldCheck,
   },
   {

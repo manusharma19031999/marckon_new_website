@@ -7,7 +7,7 @@ const faqs = [
     number: "01",
     question: "How quickly can an ad campaign go live on MARCKON screens?",
     answer:
-      "Once your 9:16 creative is finalized and cluster slots are confirmed, campaigns are deployed over-the-air via our cloud CMS within 24 to 48 hours—with zero printing or physical installation delays.",
+      "Once your 9:16 creative is finalized and cluster slots are confirmed, campaigns are deployed over-the-air via our cloud CMS within 24 to 48 hours-with zero printing or physical installation delays.",
   },
   {
     number: "02",
@@ -31,7 +31,7 @@ const faqs = [
     number: "05",
     question: "Which localities in Jaipur does MARCKON focus on?",
     answer:
-      "We curate high-dwell indoor venues—including fitness studios, specialty cafés, clinics, and commercial lobbies—across key Jaipur hubs such as C-Scheme, Malviya Nagar, Vaishali Nagar, Mansarovar, and Tonk Road.",
+      "We curate high-dwell indoor venues-including fitness studios, specialty cafés, clinics, and commercial lobbies-across key Jaipur hubs such as C-Scheme, Malviya Nagar, Vaishali Nagar, Mansarovar, and Tonk Road.",
   },
 ];
 
