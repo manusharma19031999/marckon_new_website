@@ -40,7 +40,7 @@ export const CONTACT_INFO = {
   address: "Jagdish Puri, Sirsi Road, Jaipur, Rajasthan, 302041",
   whatsappUrl:
     "https://wa.me/919024090698?text=Hi%20MARCKON%20Team%2C%20I%20would%20like%20to%20connect.",
-  instagramUrl: "https://instagram.com/marckon",
+  instagramUrl: "https://www.instagram.com/marckon_dooh?knvt=azVsY2kzcGhhbGVn",
   linkedinUrl: "https://linkedin.com/company/marckon",
   visualizerUrl: "https://visualizer.marckon.com",
   googleMapsEmbedUrl:

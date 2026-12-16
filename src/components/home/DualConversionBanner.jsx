@@ -17,7 +17,8 @@ export default function DualConversionBanner() {
             </h3>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-indigo-100 sm:text-base">
               Put your brand inside high-dwell gyms, clinics, and cafés at up to
-              85% less than static billboards - with live Proof-of-Play logs.
+              85% lower cost than static billboards - with live Proof-of-Play
+              logs.
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <Link
